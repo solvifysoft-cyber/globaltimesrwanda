@@ -10,11 +10,11 @@ import {
 } from "lucide-react";
 
 const NAV_ITEMS = [
-  { label: "Manage Articles",       icon: Newspaper,     path: "/admin/news" },
-  { label: "Manage Media",          icon: Image,         path: "/admin/media" },
-  { label: "Manage Advertisements", icon: Tv2,           path: "/admin/ads" },
-  { label: "Manage Announcements",  icon: Megaphone,     path: "/admin/announcements" },
-  { label: "Manage Comments",       icon: MessageCircle, path: "/admin/comments" },
+  { label: "Manage Articles",   icon: Newspaper,     path: "/admin/news" },
+  { label: "Manage Media",      icon: Image,         path: "/admin/media" },
+  { label: "Manage Ads",        icon: Tv2,           path: "/admin/ads" },
+  { label: "Announcements",     icon: Megaphone,     path: "/admin/announcements" },
+  { label: "Manage Comments",   icon: MessageCircle, path: "/admin/comments" },
 ];
 
 interface AdminLayoutProps {

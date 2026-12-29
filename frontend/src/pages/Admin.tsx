@@ -18,11 +18,11 @@ import {
 
 // ── Sidebar nav items ───────────────────────────────────────────────────────
 const NAV_ITEMS = [
-  { label: "Manage Articles",      icon: Newspaper,     path: "/admin/news" },
-  { label: "Manage Media",         icon: Image,         path: "/admin/media" },
-  { label: "Manage Advertisements",icon: Tv2,           path: "/admin/ads" },
-  { label: "Manage Announcements", icon: Megaphone,     path: "/admin/announcements" },
-  { label: "Manage Comments",      icon: MessageCircle, path: "/admin/comments" },
+  { label: "Manage Articles",   icon: Newspaper,     path: "/admin/news" },
+  { label: "Manage Media",      icon: Image,         path: "/admin/media" },
+  { label: "Manage Ads",        icon: Tv2,           path: "/admin/ads" },
+  { label: "Announcements",     icon: Megaphone,     path: "/admin/announcements" },
+  { label: "Manage Comments",   icon: MessageCircle, path: "/admin/comments" },
 ];
 
 // ── Stat card data ──────────────────────────────────────────────────────────
@@ -241,7 +241,7 @@ const Admin = () => {
               { label: t("admin.manageNews"),          desc: t("admin.createEdit"),              icon: Newspaper,     path: "/admin/news",          color: "border-blue-200 hover:border-blue-400 hover:bg-blue-50",   iconBg: "bg-blue-100 text-blue-600" },
               { label: t("admin.manageMedia"),         desc: t("admin.uploadMedia"),             icon: Image,         path: "/admin/media",         color: "border-green-200 hover:border-green-400 hover:bg-green-50", iconBg: "bg-green-100 text-green-600" },
               { label: t("admin.manageAds"),           desc: t("admin.controlAds"),              icon: Tv2,           path: "/admin/ads",           color: "border-yellow-200 hover:border-yellow-400 hover:bg-yellow-50", iconBg: "bg-yellow-100 text-yellow-600" },
-              { label: t("admin.manageAnnouncements"), desc: t("admin.manageAnnouncementsDesc"), icon: Megaphone,     path: "/admin/announcements", color: "border-orange-200 hover:border-orange-400 hover:bg-orange-50", iconBg: "bg-orange-100 text-orange-600" },
+              { label: "Announcements",                desc: t("admin.manageAnnouncementsDesc"), icon: Megaphone,     path: "/admin/announcements", color: "border-orange-200 hover:border-orange-400 hover:bg-orange-50", iconBg: "bg-orange-100 text-orange-600" },
               { label: t("admin.manageComments"),      desc: t("admin.manageCommentsDesc"),      icon: MessageCircle, path: "/admin/comments",      color: "border-purple-200 hover:border-purple-400 hover:bg-purple-50", iconBg: "bg-purple-100 text-purple-600" },
               { label: "Security",                     desc: "Manage password & sessions",       icon: Shield,        path: null,                   color: "border-gray-200 hover:border-gray-400 hover:bg-gray-50",   iconBg: "bg-gray-100 text-gray-600" },
             ].map((item) => (

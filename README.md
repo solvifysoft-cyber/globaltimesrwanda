@@ -75,7 +75,7 @@ npm run build
 
 ```bash
 cd ../backend
-pm2 start dist/main.js --name globaltimes-backend
+pm2 start dist/src/main.js --name globaltimes-backend --cwd /var/www/apps/globaltimesrwanda/backend
 pm2 save
 pm2 startup
 ```

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import AdminLayout from "@/components/AdminLayout";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -153,10 +154,8 @@ const ManageMedia = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <main className="flex-1 bg-background">
-        <div className="container mx-auto px-4 py-8">
+    <AdminLayout title="Manage Media" subtitle="Upload and organize media files">
+      <div>
           <Button onClick={() => navigate("/admin")} variant="outline" className="mb-6">
             <ArrowLeft className="h-4 w-4 mr-2" />
             Back to Admin
@@ -276,10 +275,8 @@ const ManageMedia = () => {
               )}
             </CardContent>
           </Card>
-        </div>
-      </main>
-      <Footer />
-    </div>
+      </div>
+    </AdminLayout>
   );
 };
 

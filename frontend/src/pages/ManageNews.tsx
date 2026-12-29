@@ -6,6 +6,7 @@ import { getLocalizedArticleFields } from "@/lib/localization";
 import { normalizeImageUrl } from "@/lib/image-utils";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import AdminLayout from "@/components/AdminLayout";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -297,10 +298,8 @@ const ManageNews = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar />
-      <main className="flex-1 bg-background">
-        <div className="container mx-auto px-4 py-8">
+    <AdminLayout title="Manage News Articles" subtitle="Create, edit and publish articles">
+      <div>
           <Button variant="outline" onClick={() => navigate("/admin")} className="mb-6">
             <ArrowLeft className="mr-2 h-4 w-4" /> Back to Admin
           </Button>
@@ -730,10 +729,8 @@ const ManageNews = () => {
               </div>
             </CardContent>
           </Card>
-        </div>
-      </main>
-      <Footer />
-    </div>
+      </div>
+    </AdminLayout>
   );
 };
 

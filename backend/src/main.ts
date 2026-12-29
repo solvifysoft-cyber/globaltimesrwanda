@@ -8,6 +8,9 @@ import { NestExpressApplication } from '@nestjs/platform-express';
 async function bootstrap() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule);
 
+  // Trust the Nginx reverse proxy so req.protocol returns 'https'
+  app.set('trust proxy', 1);
+
   // Increase JSON/body payload limit for large uploads (e.g., base64 images)
   app.use(json({ limit: '20mb' }));
   app.use(urlencoded({ limit: '20mb', extended: true }));

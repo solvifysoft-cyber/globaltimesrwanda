@@ -1,0 +1,34 @@
+# Root gitignore
+
+# Never commit real secrets
+backend/.env
+backend/.env.local
+backend/.env.development.local
+backend/.env.test.local
+
+# Frontend env (real secrets)
+frontend/.env
+frontend/.env.local
+
+# Node modules
+**/node_modules/
+
+# Build outputs
+backend/dist/
+frontend/dist/
+
+# Uploaded files (too large for git)
+backend/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
